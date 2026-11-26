@@ -1,0 +1,41 @@
+
+customer = input("Enter customer name: ")
+item = input("Enter item name: ")
+quantity = int(input("Enter quantity: "))
+price = float(input("Enter price per unit: "))
+
+amount = quantity * price
+gst = amount * 5 / 100
+total = amount + gst
+
+print("\"Shree Krishna Kirana Store\"")
+print("Customer:\t" + customer)
+print("Item:\t\t" + item)
+print("Quantity:\t" + str(quantity) + "\n")
+
+print("Amount:\t\t₹" + str(amount))
+print("GST (5%):\t₹" + str(gst))
+print("Final Total:\t₹" + str(total))
+print("Whole Rupees:\t₹" + str(int(total)))
+
+"""
+Test 1: 4 units at ₹45.50
+"Shree Krishna Kirana Store"
+ Customer: Bhomeshwariba
+ Item: Rice
+ Quantity: 4
+
+ Amount: ₹182.0
+ GST (5%): ₹9.1
+ Final Total: ₹191.1
+ Whole Rupees: ₹191
+ Test 2: 2 units at ₹150
+ "Shree Krishna Kirana Store"
+ Customer: Bhomeshwariba
+ Item: Rice
+ Quantity: 2
+
+ Amount: ₹300.0
+ GST (5%): ₹15.0
+ Final Total: ₹315.0
+ Whole Rupees: ₹315"""

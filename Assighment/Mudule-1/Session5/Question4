@@ -1,0 +1,80 @@
+menu = [
+    "Veg Sandwich",
+    "Masala Dosa",
+    "Pav Bhaji",
+    "Cheese Pizza",
+    "Veg Burger",
+    "Manchurian",
+    "French Fries",
+    "Cold Coffee"
+]
+
+prices = [40, 80, 70, 120, 90, 60, 50, 45]
+
+# Print Menu
+count = 0
+
+for dish in menu:
+    count = count + 1
+    print(str(count) + ". " + dish)
+
+# Calculate Total and Costly Dishes
+total = 0
+costly_count = 0
+
+for price in prices:
+    total = total + price
+
+    if price > 60:
+        costly_count = costly_count + 1
+
+print("Total Price: ₹", total)
+print("Dishes costing more than ₹60:", costly_count)
+
+# Weekly Offer Slip
+print("\nWeekly Offer Slip")
+
+for day in range(1, 7):
+    discount = 10 + (day - 1) * 5
+    print("Day " + str(day) + ": ₹" + str(discount) + " off")
+
+# Count Vowels and Spaces
+board_name = "Welcome To College Canteen"
+
+vowels = 0
+spaces = 0
+
+for letter in board_name:
+    if letter in "aeiouAEIOU":
+        vowels = vowels + 1
+
+    if letter == " ":
+        spaces = spaces + 1
+
+print("\nCanteen Board Name:", board_name)
+print("Total Vowels:", vowels)
+print("Total Spaces:", spaces)
+
+"""# Output:
+1. Veg Sandwich
+2. Masala Dosa
+3. Pav Bhaji
+4. Cheese Pizza
+5. Veg Burger
+6. Manchurian
+7. French Fries
+8. Cold Coffee
+Total Price: ₹ 555
+Dishes costing more than ₹60: 4
+
+Weekly Offer Slip
+Day 1: ₹10 off
+Day 2: ₹15 off
+Day 3: ₹20 off
+Day 4: ₹25 off
+Day 5: ₹30 off
+Day 6: ₹35 off
+
+Canteen Board Name: Welcome To College Canteen
+Total Vowels: 10
+Total Spaces: 3"""

@@ -1,0 +1,28 @@
+password = input("Enter your password: ")
+
+print("Password length:", len(password))
+print("First character:", password[0])
+print("Last character:", password[-1])
+print("Password backwards:", password[::-1])
+
+# Initialize counters
+digits = 0
+uppercase = 0
+lowercase = 0
+special = 0
+
+# Count password characters
+for ch in password:
+    if ch.isdigit():
+        digits += 1
+    elif ch.isupper():
+        uppercase += 1
+    elif ch.islower():
+        lowercase += 1
+    else:
+        special += 1
+
+print("Digits:", digits)
+print("Uppercase letters:", uppercase)
+print("Lowercase letters:", lowercase)
+print("Special characters:", special)

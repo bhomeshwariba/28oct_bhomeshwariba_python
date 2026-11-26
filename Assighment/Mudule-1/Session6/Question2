@@ -1,0 +1,34 @@
+# Volunteer Code Check
+
+secret_code = "FEST26"
+attempts = 0
+unlocked = False
+
+while attempts < 3 and unlocked == False:
+    code = input("Enter volunteer code: ")
+    attempts = attempts + 1
+
+    if code == secret_code:
+        unlocked = True
+
+if unlocked == True:
+    print("Gate unlocked")
+
+else:
+    print("Locked after 3 wrong attempts")
+
+
+# Visitor Entry System
+
+if unlocked == True:
+
+    count = 0
+
+    name = input("Enter visitor name (type 'done' to finish): ")
+
+    while name != "done":
+        count = count + 1
+
+        name = input("Enter visitor name (type 'done' to finish): ")
+
+    print("Total visitors entered:", count)

@@ -1,0 +1,16 @@
+menu = [
+    "Veg Sandwich",
+    "Masala Dosa",
+    "Pav Bhaji",
+    "Cheese Pizza",
+    "Veg Burger",
+    "Manchurian",
+    "French Fries",
+    "Cold Coffee"
+]
+
+count = 0
+
+for dish in menu:
+    count = count + 1
+    print(str(count) + ". " + dish)
