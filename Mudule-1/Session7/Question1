@@ -1,0 +1,13 @@
+total_tiffins = 0
+
+while True:
+    name = input("Enter customer name (type 'stop' to finish): ")
+
+    if name == "stop":
+        break
+
+    tiffins = int(input("Enter number of tiffins: "))
+
+    total_tiffins = total_tiffins + tiffins
+
+print("Total tiffins ordered:", total_tiffins)

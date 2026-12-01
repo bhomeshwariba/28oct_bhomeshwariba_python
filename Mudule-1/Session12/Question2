@@ -1,0 +1,41 @@
+students = {
+    "Aarav": (85, 78, 90, 88),
+    "Diya": (76, 82, 89, 91),
+    "Krish": (92, 87, 95, 80),
+    "Riya": (68, 75, 80, 72),
+    "Vivaan": (88, 90, 84, 79)
+}
+
+def get_total(marks):
+    total = 0
+
+    for mark in marks:
+        total = total + mark
+
+    return total
+
+def get_grade(percentage):
+    if percentage >= 75:
+        return "A"
+    elif percentage >= 60:
+        return "B"
+    elif percentage >= 40:
+        return "C"
+    else:
+        return "F"
+
+def get_result(marks):
+    total = get_total(marks)
+    percentage = (total / 400) * 100
+    grade = get_grade(percentage)
+
+    return total, percentage, grade
+
+print("--- School Result Report ---")
+
+for name, marks in students.items():
+    total, percentage, grade = get_result(marks)
+
+    print(name, ":", "Total =", total,
+          "| Percentage =", round(percentage, 2), "%",
+          "| Grade =", grade)

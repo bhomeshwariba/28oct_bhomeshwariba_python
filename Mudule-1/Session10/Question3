@@ -1,0 +1,28 @@
+team_players = (
+    "Virat Kohli",
+    "Rohit Sharma",
+    "Shubman Gill",
+    "KL Rahul",
+    "Hardik Pandya",
+    "Rishabh Pant",
+    "Ravindra Jadeja",
+    "Jasprit Bumrah",
+    "Mohammed Shami",
+    "Kuldeep Yadav",
+    "Mohammed Siraj"
+)
+
+reserves = (
+    "Ishan Kishan",
+    "Axar Patel",
+    "Washington Sundar"
+)
+
+full_squad = team_players + reserves
+
+print("Total Squad Size:", len(full_squad))
+
+print("Full Squad:")
+
+for player in full_squad:
+    print(player)

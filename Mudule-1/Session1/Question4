@@ -1,0 +1,16 @@
+print("========================================")
+pritn("          BRIGHT FUTURE CLASSES")
+print("========================================")
+print("Owner   : Bhomeshwariba Solanki")
+print("Subject : Python, C, C++")
+print("City    : Rajkot")
+print("Phone   : 90000 00000")
+print("========================================")
+
+# Terminal Output:
+"""========================================
+Traceback (most recent call last):
+  File "d:\28oct_python\Assighment\Mudule-1\Session1\Question4", line 2, in <module>
+    pritn("          BRIGHT FUTURE CLASSES")
+    ^^^^^
+NameError: name 'pritn' is not defined. Did you mean: 'print'?"""
