@@ -1,0 +1,20 @@
+
+stdata = []
+
+n = int(input("Enter number of students: "))
+
+for i in range(n):
+    print("Student", i+1)
+
+    id = int(input("Enter student id: "))
+    name = input("Enter student name: ")
+    sub = input("Enter student sub:")
+
+    stdata.append({
+        'id': id,
+        'name': name,
+        'subjects': sub,
+    })
+
+print("Student Details:")
+print(stdata)
