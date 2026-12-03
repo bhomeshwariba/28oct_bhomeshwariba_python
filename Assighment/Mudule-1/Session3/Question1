@@ -1,0 +1,7 @@
+
+customer = input("Enter customer name: ")
+item = input("Enter item name: ")
+quantity = int(input("Enter quantity: "))
+price = float(input("Enter price per unit: "))
+
+print("Customer:", customer, "| Item:", item, "| Quantity:", quantity)

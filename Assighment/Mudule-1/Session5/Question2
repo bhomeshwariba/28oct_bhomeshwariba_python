@@ -1,0 +1,30 @@
+menu = [
+    "Veg Sandwich",
+    "Masala Dosa",
+    "Pav Bhaji",
+    "Cheese Pizza",
+    "Veg Burger",
+    "Manchurian",
+    "French Fries",
+    "Cold Coffee"
+]
+
+prices = [40, 80, 70, 120, 90, 60, 50, 45]
+
+count = 0
+
+for dish in menu:
+    count = count + 1
+    print(str(count) + ". " + dish)
+
+total = 0
+costly_count = 0
+
+for price in prices:
+    total = total + price
+
+    if price > 60:
+        costly_count = costly_count + 1
+
+print("Total Price: ₹", total)
+print("Dishes costing more than ₹60:", costly_count)

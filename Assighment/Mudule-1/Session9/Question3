@@ -1,0 +1,63 @@
+shelf = [
+    "Python Basics",
+    "C Programming",
+    "Web Development",
+    "Data Science",
+    "Java Beginner",
+    "Database Management",
+    "HTML and CSS",
+    "Learn C++"
+]
+
+while True:
+    print("\n===== Library Menu =====")
+    print("1. Show shelf")
+    print("2. Issue a book")
+    print("3. Add a book")
+    print("4. Remove last title")
+    print("5. Exit")
+
+    choice = input("Enter your choice: ")
+
+    if choice == "1":
+        print("\nBooks available on shelf:")
+        for book in shelf:
+            print(book)
+
+    elif choice == "2":
+        title = input("Enter book title to issue: ")
+
+        if title in shelf:
+            shelf.remove(title)
+            print("Book issued successfully:", title)
+        else:
+            print("Sorry! This book is not available on the shelf.")
+
+    elif choice == "3":
+        title = input("Enter new book title: ")
+        position = int(input("Enter position (0 for top, any other number for end): "))
+
+        if position == 0:
+            shelf.insert(0, title)
+            print("Book added at the top successfully!")
+        else:
+            shelf.append(title)
+            print("Book added at the end successfully!")
+
+        print("\nUpdated shelf:")
+        for book in shelf:
+            print(book)
+
+    elif choice == "4":
+        if len(shelf) > 0:
+            removed_book = shelf.pop()
+            print("Removed last book:", removed_book)
+        else:
+            print("Shelf is empty")
+
+    elif choice == "5":
+        print("Thank you for visiting the library!")
+        break
+
+    else:
+        print("Invalid choice! Please try again.")
