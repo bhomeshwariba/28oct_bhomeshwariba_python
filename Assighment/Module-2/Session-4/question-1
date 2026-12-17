@@ -1,0 +1,23 @@
+routes = (
+    ("Gujarat Express", "Ahmedabad", "Mumbai", "06:00", 490, True),
+
+    ("Saurashtra Express", "Rajkot", "Surat", "07:30", 450, True),
+
+    ("Royal Express", "Junagadh", "Vadodara", "09:15", 350, False),
+
+    ("Desert Express", "Jaipur", "Delhi", "11:00", 280, True),
+
+    ("Coastal Express", "Mumbai", "Goa", "14:30", 590, True),
+
+    ("Mountain Express", "Delhi", "Chandigarh", "18:45", 245, False)
+)
+
+print("========== TRAIN TIMETABLE ==========")
+
+for train in routes:
+
+    name, from_city, to_city, departure, distance, ac = train
+
+    print(f"Train: {name} | From: {from_city} | To: {to_city} | Departure: {departure} | Distance: {distance} km | AC Available: {ac}")
+
+print("======================================")
